@@ -6,3 +6,11 @@ class Tache {
     nombreTotal++;
   }
 }
+
+void main() {
+  Tache("Faire les courses");
+  Tache("Répondre aux emails");
+  Tache("Préparer le rapport");
+
+  print("Nombre total de tâches : ${Tache.nombreTotal}");
+}
