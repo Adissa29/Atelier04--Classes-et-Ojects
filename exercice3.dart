@@ -10,3 +10,9 @@ class Compte {
     if (montant > 0) _solde += montant;
   }
 }
+
+void main() {
+  var compte = Compte('CA-1234-4501');
+  compte.depot(150);
+  print('Solde après dépôt: ${compte.solde}');
+}
